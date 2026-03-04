@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Stone Paper Scissor</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="container">
+
+            <h1>Stone Paper Scissor</h1>
+
+            <div class="choices">
+                <button onclick="play('stone')">🪨 Stone</button>
+                <button onclick="play('paper')">📄 Paper</button>
+                <button onclick="play('scissor')">✂️ Scissor</button>
+            </div>
+
+            <h2 id="result">Choose your move</h2>
+
+            <div class="score">
+                <p>You: <span id="userScore">0</span></p>
+                <p>Computer: <span id="compScore">0</span></p>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
